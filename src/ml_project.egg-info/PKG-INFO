@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: ml-project
+Version: 0.1.0
+Summary: ML + MLOps practice project
+Author-email: Prajwal <example@example.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: pyyaml
+Requires-Dist: joblib
+
+"# ML Project" 

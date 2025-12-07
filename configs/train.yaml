@@ -1,0 +1,13 @@
+paths:
+  data_path: "data/titanic.csv"
+  model_dir: "models"
+
+train:
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: "RandomForestClassifier"
+  n_estimators: 200
+  max_depth: null  # null = no limit
+  n_jobs: -1

@@ -1,0 +1,28 @@
+
+## 4️⃣ Step 4 — Add a basic `.gitignore`
+
+# In project root, create `.gitignore`:
+
+# ```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+.env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data & models (optional)
+data/
+logs/
+models/
+
+# Mypy cache
+.mypy_cache/
