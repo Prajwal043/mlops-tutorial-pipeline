@@ -1,0 +1,16 @@
+env: "prod"
+
+etl:
+  db_path: "data/database/titanic_prod.db"
+
+  raw:
+    passengers_csv: "data/raw/passengers.csv"
+    tickets_csv: "data/raw/tickets.csv"
+
+  tables:
+    passengers_table: "passengers"
+    tickets_table: "tickets"
+
+  processed:
+    csv_output: "data/processed/titanic_processed_prod.csv"
+    parquet_output: "data/processed/titanic_processed_prod.parquet"

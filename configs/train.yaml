@@ -1,5 +1,7 @@
+env: "dev"
+
 paths:
-  data_path: "data/titanic.csv"
+  data_path: "data/processed/titanic_processed.csv"
   model_dir: "models"
 
 train:
@@ -9,5 +11,5 @@ train:
 model:
   type: "RandomForestClassifier"
   n_estimators: 200
-  max_depth: null  # null = no limit
+  max_depth: null
   n_jobs: -1

@@ -28,14 +28,19 @@ class ModelTrainer:
     def preprocess(self, df: pd.DataFrame) -> Tuple[pd.DataFrame, pd.Series]:
         logger.info("Starting preprocessing")
 
-        if "Survived" not in df.columns:
-            logger.error("Target column 'Survived' not found in dataframe")
-            raise InvalidDataError("Target column 'Survived' not found")
+        # ✅ Normalize column names to lowercase (works with both raw & processed data)
+        df = df.copy()
+        df.columns = [col.strip().lower() for col in df.columns]
 
-        df = df.dropna(subset=["Survived"])
+        if "survived" not in df.columns:
+            logger.error("Target column 'survived' not found in dataframe")
+            raise InvalidDataError("Target column 'survived' not found")
 
-        y = df["Survived"]
-        X = df.drop(columns=["Survived"])
+        # Drop rows with missing target
+        df = df.dropna(subset=["survived"])
+
+        y = df["survived"]
+        X = df.drop(columns=["survived"])
 
         # Basic validation
         if X.shape[0] == 0:
@@ -47,6 +52,7 @@ class ModelTrainer:
 
         logger.info(f"Preprocessing complete. Feature shape: {X.shape}")
         return X, y
+
 
     def train(self, df: pd.DataFrame) -> float:
         logger.info("Starting model training")

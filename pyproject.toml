@@ -7,7 +7,7 @@ name = "ml-project"
 version = "0.1.0"
 description = "ML + MLOps practice project"
 authors = [
-  { name = "Prajwal", email = "example@example.com" }
+  { name = "Prajwal", email = "prajwal043@gmail.com" }
 ]
 readme = "README.md"
 requires-python = ">=3.10"
